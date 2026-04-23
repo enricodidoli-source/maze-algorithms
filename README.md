@@ -8,8 +8,11 @@ Study of maze generation algorithms, analyzing computational complexity and solv
 
 ## 📂 Project Structure
 ├── maze_analysis.ipynb          # Main analysis
+|
 ├── Maze_Generation_Data/        # Pre-generated data per algorithm
+|
 ├── Maze_Generating_Algrithms.pdf           # Final report
+|
 └── README.md
 
 ## Algorithms Implemented
