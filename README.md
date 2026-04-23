@@ -2,11 +2,19 @@
 
 Course project for Database and Algorithms course (University of Turin)
 
+---
+
 ## Description
 
 Study of maze generation algorithms, analyzing computational complexity and solving complexity for A* solver algorithm.
 
+---
+
 ## 📂 Project Structure
+
+```
+maze-algorithms
+|
 ├── maze_analysis.ipynb          # Main analysis
 |
 ├── Maze_Generation_Data/        # Pre-generated data per algorithm
@@ -14,6 +22,9 @@ Study of maze generation algorithms, analyzing computational complexity and solv
 ├── Maze_Generating_Algrithms.pdf           # Final report
 |
 └── README.md
+```
+
+---
 
 ## Algorithms Implemented
 
@@ -25,4 +36,4 @@ Study of maze generation algorithms, analyzing computational complexity and solv
 
 - Solver Agent: A* Algorithm
 
-
+---
