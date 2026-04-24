@@ -36,4 +36,8 @@ maze-algorithms
 
 - Solver Agent: A* Algorithm
 
+## Results
+Aldous–Broder and Wilson algorithms exhibit the highest complexity, with no predictable pattern and many decision points, making them the most challenging to solve.
+Prim's algorithm results to be the most predictable, while Eller's algorithm is the fastest at maze generation, but also one of the most predictable.
+
 ---
